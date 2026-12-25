@@ -1,0 +1,7 @@
+method,features,cv_f1,test_f1
+"Baseline, raw features",13,0.919,0.831
+"Baseline, scaled",13,0.929,0.945
+Variance threshold,10,0.927,0.926
+K-best,13,0.929,0.945
+RFE,8,0.938,0.926
+L1 penalty,11,0.935,0.908
